@@ -65,3 +65,18 @@ techdesk-db-postgresql/
 │   ├── 03_dml_select_consultas.sql
 │   └── 04_dml_update_delete.sql
 └── README.md
+---
+
+## 📊 Evidências de Execução (PostgreSQL / Neon)
+
+### 1. Painel de Chamados Ativos (JOINs e Tratamento de Nulos)
+![Painel de Chamados Ativos](docs/select_1_chamados_ativos.jpg)
+
+### 2. Top 2 Chamados Concluídos com Avaliação (ORDER BY e LIMIT)
+![Avaliações de Atendimento](docs/select_2_avaliacoes.jpg)
+
+### 3. Histórico Cronológico de Interações Técnicas
+![Interações Técnicas](docs/select_3_interacoes.jpg)
+
+### 4. Diretório de Colaboradores e Telefones (Validação 1FN)
+![Diretório de Colaboradores](docs/select_4_colaboradores.jpg)
