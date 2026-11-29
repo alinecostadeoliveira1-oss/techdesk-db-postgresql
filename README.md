@@ -66,7 +66,7 @@ techdesk-db-postgresql/
 │   └── 04_dml_update_delete.sql
 └── README.md
 ---
-'''
+```
 
 ## 📊 Evidências de Execução (PostgreSQL / Neon)
 
